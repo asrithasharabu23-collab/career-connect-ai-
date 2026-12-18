@@ -1,0 +1,11 @@
+
+Flask
+Flask-Cors
+Flask-JWT-Extended
+Flask-Bcrypt
+Flask-SQLAlchemy
+PyMySQL
+python-dotenv
+openai
+PyPDF
+Werkzeug
